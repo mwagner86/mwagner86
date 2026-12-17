@@ -4,7 +4,7 @@
 ---
 
 ### Now
-* **Bachelor's thesis** in the Information Security department of **PowerCo SE**, supervised by the CISO, with Technische Hochschule Brandenburg (since 10/2026):
+* **Bachelor's thesis** in the Information Security department of **PowerCo SE**, with Technische Hochschule Brandenburg (since 10/2026):
   *Cybersecurity Contingency Planning for Automotive Suppliers: IATF 16949 and Regulatory Integration*
 * Before that, **internship in Information Security (GRC)** at PowerCo SE (10/2025 – 07/2026): regulatory analysis around NIS-2 and the Cyber Resilience Act, mapping requirements between established security standards and new regulation, policy work and stakeholder workshops.
 * **Digital First Responder** in the BSI Cyber Security Network (volunteer, IT incident response, 2025 – 2026).
